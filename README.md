@@ -16,7 +16,7 @@ For the **last 7 years** I've been writing code across the stack—web, desktop,
 
 My passion is **code**, **optimize**, and **rewrite** when it isn't lean enough. If the free or fast path doesn't exist yet, that's my backlog.
 
-Check out **[CTD Studio](https://github.com/cxernlol/code-to-diagram)** (local-first diagrams & **ctd-mcp**) and **[Troupe](https://github.com/gnoviawan/troupe)** on [usetroupe.dev](https://usetroupe.dev) — I also work on a [fork](https://github.com/cxernlol/troupe).
+Check out **[CTD Studio](https://github.com/cxernlol/code-to-diagram)** (local-first diagrams & **ctd-mcp**) and **Subline on [subline.live](https://subline.live).
 
 ### My work
 
