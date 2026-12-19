@@ -1,82 +1,59 @@
-## Hi there, I'm Ryv 👋
+## Hi, I'm Ryv
 
 <p align="center">
-  <a href="https://code-to-diagram.vercel.app/" target="_blank"><img alt="ctdstudio.dev" src="https://img.shields.io/badge/ctdstudio.dev-6366f1?style=for-the-badge&logo=visualstudiocode&logoColor=white" /></a>
-  <a href="https://subline.live/" target="_blank"><img alt="ctdstudio.dev" src="https://img.shields.io/badge/subline.live-6366f1?style=for-the-badge&logo=visualstudiocode&logoColor=white" /></a>
+  <a href="https://code-to-diagram.vercel.app/" target="_blank"><img alt="CTD Studio" src="https://img.shields.io/badge/ctdstudio.dev-6366f1?style=for-the-badge&logo=visualstudiocode&logoColor=white" /></a>
+  <a href="https://subline.live/" target="_blank"><img alt="Subline" src="https://img.shields.io/badge/subline.live-6366f1?style=for-the-badge&logo=visualstudiocode&logoColor=white" /></a>
   <a href="https://x.com/mrshimn" target="_blank"><img alt="X" src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://www.threads.com/@w21yo" target="_blank"><img alt="Threads" src="https://img.shields.io/badge/Threads-000?style=for-the-badge&logo=threads&logoColor=white" /></a>
   <a href="https://www.instagram.com/arcashimn/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
-I'm a **full-stack** engineer (5+ years) and **AI** engineer (1+ year). All opinions are my own.
+I'm a full-stack engineer with 5+ years of experience and 1+ year as an AI engineer. I've been writing code for seven years across web, desktop, and developer tools, and I care most about software that runs fast on real hardware. All opinions are my own.
 
-For the **last 7 years** I've been writing code across the stack—web, desktop, and tools that should run fast on real hardware.
+I build local-first tools that replace paid software with free ones. When a free option already exists but is slow or bloated, I write a leaner one.
 
-> Paid tool? There should be a **free** one.  
-> Not fast or lean enough? **I'll ship one** and tune it.
+My current projects are [CTD Studio](https://github.com/cxernlol/code-to-diagram), a local-first diagram tool with an MCP server, and [Subline](https://subline.live), browser-based live captions for streamers.
 
-My passion is **code**, **optimize**, and **rewrite** when it isn't lean enough. If the free or fast path doesn't exist yet, that's my backlog.
+## My work
 
-Check out **[CTD Studio](https://github.com/cxernlol/code-to-diagram)** (local-first diagrams & **ctd-mcp**) and **Subline** on [subline.live](https://subline.live).
-
-### My work
-
-I build local-first dev tools and desktop apps—free alternatives when paid software is rent, bloat, or both.
-
-OSS projects I'd highlight:
+I build local-first developer tools and desktop apps that work as free alternatives to paid software.
 
 <table>
   <thead align="center">
     <tr>
-      <td><b>📦 Projects</b></td>
-      <td><b>📜 Language</b></td>
-      <td><b>⭐ Stars</b></td>
-      <td><b>🔀 Forks</b></td>
-      <td><b>ℹ️ Issues</b></td>
-      <td><b>📬 Pull requests</b></td>
+      <td><b>Project</b></td>
+      <td><b>Language</b></td>
+      <td><b>Stars</b></td>
+      <td><b>Forks</b></td>
+      <td><b>Issues</b></td>
+      <td><b>Pull requests</b></td>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/cxernlol/code-to-diagram"><b>📐 code-to-diagram</b></a> — CTD Studio & <b>ctd-mcp</b> (Mermaid, DOT, PlantUML, D2, SQL, TS, XML)</td>
+      <td><a href="https://github.com/cxernlol/code-to-diagram"><b>code-to-diagram</b></a>: local-first diagram studio with an MCP server.
       <td><img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/cxernlol/code-to-diagram?style=flat-square&labelColor=343b41" /></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/cxernlol/code-to-diagram?style=flat-square&labelColor=343b41" /></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/cxernlol/code-to-diagram?style=flat-square&labelColor=343b41" /></td>
       <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/cxernlol/code-to-diagram?style=flat-square&labelColor=343b41" /></td>
     </tr>
-        <tr>
-      <td><a href="https://github.com/cxernlol/orchestrator-studio"><b>🌐 Subline</b></a> — Subline / Browser Based Live Stream Captions for Streamers <a href="https://subline.live">subline.live</a></td>
+    <tr>
+      <td><a href="https://github.com/cxernlol/orchestrator-studio"><b>Subline</b></a>: live captions for streamers, in the browser. <a href="https://subline.live">subline.live</a></td>
       <td><img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/cxernlol/orchestrator-studio?style=flat-square&labelColor=343b41" /></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/cxernlol/orchestrator-studio?style=flat-square&labelColor=343b41" /></td>
       <td><img alt="Issues" src="https://img.shields.io/github/issues/cxernlol/orchestrator-studio?style=flat-square&labelColor=343b41" /></td>
       <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/cxernlol/orchestrator-studio?style=flat-square&labelColor=343b41" /></td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/gnoviawan/troupe"><b>🎭 Troupe</b></a> — terminal / workspace manager · <a href="https://usetroupe.dev">usetroupe.dev</a> · <a href="https://github.com/cxernlol/troupe">my fork</a></td>
-      <td><img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/gnoviawan/troupe?style=flat-square&labelColor=343b41" /></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/gnoviawan/troupe?style=flat-square&labelColor=343b41" /></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/gnoviawan/troupe?style=flat-square&labelColor=343b41" /></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/gnoviawan/troupe?style=flat-square&labelColor=343b41" /></td>
-    </tr>
   </tbody>
 </table>
 
 <!-- When GitHub Sponsors is approved:
-If you like my work and want to support me, you can [sponsor me on GitHub 💖](https://github.com/sponsors/cxernlol)
+If you like my work and want to support me, you can [sponsor me on GitHub](https://github.com/sponsors/cxernlol)
 -->
 
-<p align="center"><strong>You can also find me on other social media:</strong></p>
-
-<p align="center">
-  <a href="https://x.com/mrshimn" target="_blank">@mrshimn</a> ·
-  <a href="https://www.threads.com/@w21yo" target="_blank">@w21yo</a> ·
-  <a href="https://www.instagram.com/ryv.nq/" target="_blank">@Ryv.nq</a>
-</p>
-
-### My toolbox
+## Toolbox
 
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -104,17 +81,17 @@ If you like my work and want to support me, you can [sponsor me on GitHub 💖](
   <img alt="Vercel" src="https://img.shields.io/badge/-Vercel-000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
-### Core beliefs
+## Principles
 
-* **Paid implies a free path** — if the free one doesn't exist or is trash, that's my backlog.
-* **Electron vs hardware** — if boot beats the OS, it's broken.
-* **Subscriptions for local tools are a scam** — own the hardware, own the software.
-* **Open source or bust** — audit, build, strip tracking, or don't trust it.
-* **"Works on my machine"** — environment failure, not a punchline.
+- Paid software should have a free alternative. When one doesn't exist, I build it.
+- Tools that work offline shouldn't need a subscription, so I build local-first.
+- Startup time matters. An app that opens slower than the operating system boots has a bug.
+- I prefer open source because I can audit the code, build it myself, and remove tracking.
+- A change isn't finished until it builds and passes tests in CI, not only on my machine.
 
-### Daily routine
+## How I work
 
-1. Write ~50 lines of Rust (or wire an agent to the right MCP).
-2. Spend 45 minutes on lifetime annotations.
-3. Find the bug was a typo on line 4.
-4. Push at 3:42 AM with a commit message HR bots would flag.
+- I use Rust for systems code and TypeScript for web and tooling.
+- I connect AI agents to external tools through MCP.
+- I measure first, then rewrite the slow parts.
+- I ship in small releases and fix what users report.
